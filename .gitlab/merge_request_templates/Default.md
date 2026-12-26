@@ -1,4 +1,12 @@
-<!-- org-mr-template:begin version=1.0.2 -->
+<!-- org-mr-template:begin version=1.4.0 -->
+<!-- REQUIRED: the title must reference the ticket id, e.g. "ZEP-0042: <summary>". -->
+<!-- With several tickets, put the primary id in the title and list all of them below. -->
+
+## Tickets
+
+- ZEP-0000 — <what this MR does for this ticket>
+<!-- One line per ticket. Use "None — <reason>" only when no ticket applies. -->
+
 ## Why
 
 <!-- What problem does this solve, and why is this approach appropriate? -->
@@ -15,13 +23,14 @@
 
 ## Validation evidence
 
-| Check | Evidence and result |
-| --- | --- |
-| Automated | `exact command` — passed / failed / not run |
-| Manual | Steps performed and observed result |
-| Visual | Before/after links, screenshots, or N/A |
+<!-- Done evidence: every command you ran and its real result. Never list a check you did not run. -->
 
-<!-- Never report a check as passing unless it was actually run. Explain anything not run. -->
+| Command | Result |
+| --- | --- |
+| `exact command` | passed / failed — key output line |
+
+- **Artifacts:** screenshots, logs, pipeline or report links, or N/A
+- **Not run:** each skipped check and why, or None
 
 ## Risk and delivery
 
@@ -54,7 +63,7 @@
 
 - [ ] I reviewed the complete diff, including generated and lock files.
 - [ ] The MR contains no unrelated refactors or formatting churn.
-- [ ] Validation evidence above is accurate.
+- [ ] Every command in Validation evidence was run, and its result is the real output.
 - [ ] Required documentation, migrations, and operational changes are included.
 - [ ] No secrets, credentials, personal data, or sensitive logs were introduced.
 

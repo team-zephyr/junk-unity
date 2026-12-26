@@ -1,0 +1,6 @@
+# org-standards-include:begin version=1.4.0
+include:
+  - project: zephyr/engineering-standards
+    ref: v1.4.0
+    file: /ci/agent-standards.yml
+# org-standards-include:end
